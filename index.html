@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyVehicule - Documentation</title>
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="apple-touch-icon" href="images/favicon.png">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <img src="images/favicon.png" alt="MyVehicule" class="logo-icon">
+                <span>MyVehicule</span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="#features">Fonctionnalités</a></li>
+                <li><a href="#guide">Guide</a></li>
+                <li><a href="#faq">FAQ</a></li>
+            </ul>
+            <div class="nav-lang">
+                <a href="index.html" class="active">FR</a>
+                <span>|</span>
+                <a href="en/index.html">EN</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <img src="images/favicon.png" alt="MyVehicule" class="hero-icon">
+            <h1>MyVehicule</h1>
+            <p class="hero-subtitle">Votre registre de kilométrage affaires et personnel</p>
+            <p class="hero-description">
+                Application iOS, iPadOS et macOS pour noter vos trajets, séparer l'usage d'affaires
+                de l'usage personnel et suivre la disponibilité de votre voiture de fonction.
+            </p>
+            <div class="hero-badges">
+                <span class="badge">iOS</span>
+                <span class="badge">iPadOS</span>
+                <span class="badge">macOS</span>
+                <span class="badge">Voiture de fonction ou personnelle</span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="features" class="section">
+            <div class="container">
+                <h2>Fonctionnalités</h2>
+
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">🚗</div>
+                        <h3>Plusieurs véhicules</h3>
+                        <p>Voiture de fonction ou voiture personnelle, chacune avec son odomètre, ses trajets et ses statistiques.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">💼</div>
+                        <h3>Trajets d'affaires</h3>
+                        <p>Date, odomètre, départ, destination et raison: les informations demandées par l'ARC et Revenu Québec.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">🏠</div>
+                        <h3>Trajets personnels</h3>
+                        <p>Seuls les kilomètres comptent: saisie rapide avec une note facultative.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">⚡</div>
+                        <h3>Ajout en un geste</h3>
+                        <p>Boutons Affaires et Personnel directement sur la fiche du véhicule. L'odomètre de départ est déjà rempli.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">📊</div>
+                        <h3>Cette année</h3>
+                        <p>Kilomètres affaires et personnels de l'année, avec une barre de répartition.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">📅</div>
+                        <h3>Disponibilité</h3>
+                        <p>Pour une voiture de fonction: périodes où la voiture n'était pas à votre disposition et jours disponibles.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">🧮</div>
+                        <h3>Frais pour droit d'usage</h3>
+                        <p>Périodes de 30 jours, plafond de km personnels et facteur de réduction, à titre indicatif.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">💵</div>
+                        <h3>Remboursement</h3>
+                        <p>Pour une voiture personnelle: montant estimé selon votre taux par km d'affaires.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">📈</div>
+                        <h3>Sommaire annuel</h3>
+                        <p>Par année ou pour toutes les années, pourcentage d'affaires et comparatif d'une année à l'autre.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="guide" class="section section-alt">
+            <div class="container">
+                <h2>Guide d'utilisation</h2>
+
+                <div class="guide-content">
+                    <article class="guide-article">
+                        <h3>🚗 Ajouter un véhicule</h3>
+                        <p>Au premier lancement, touchez <strong>Ajouter un véhicule</strong>. Ensuite, utilisez le bouton <strong>+</strong> de la liste ou le menu <strong>Modifier → Ajouter un véhicule</strong> sur la fiche d'un véhicule.</p>
+                        <ul>
+                            <li><strong>Type</strong> - Voiture de fonction (fournie par l'employeur) ou voiture personnelle</li>
+                            <li><strong>Informations</strong> - Nom, marque, modèle, année et plaque. Un nom, une marque ou un modèle suffit.</li>
+                            <li><strong>Odomètre initial</strong> - La lecture de l'odomètre au moment où vous commencez à utiliser l'app</li>
+                            <li><strong>Attribuée le</strong> (voiture de fonction) - Date à laquelle la voiture a été mise à votre disposition</li>
+                            <li><strong>Taux par km</strong> (voiture personnelle) - Taux de remboursement pour les km d'affaires, facultatif</li>
+                        </ul>
+                        <p>S'il n'y a qu'un seul véhicule, l'app ouvre directement sa fiche au lancement.</p>
+                    </article>
+
+                    <article class="guide-article">
+                        <h3>📋 Fiche du véhicule</h3>
+                        <ul>
+                            <li><strong>Informations</strong> - Odomètre actuel et date d'attribution. Touchez <strong>Détails</strong> pour voir le type, la marque, le modèle et la plaque.</li>
+                            <li><strong>Cette année</strong> - Km d'affaires et personnels de l'année en cours, barre de répartition et, pour une voiture de fonction, jours de disponibilité</li>
+                            <li><strong>Kilométrage</strong> - Boutons <strong>Affaires</strong> et <strong>Personnel</strong> pour ajouter un trajet, puis Trajets, Disponibilité et Sommaire annuel</li>
+                        </ul>
+                        <p>Le menu <strong>Modifier</strong> permet de modifier ce véhicule ou d'en ajouter un autre.</p>
+                    </article>
+
+                    <article class="guide-article">
+                        <h3>💼 Trajet d'affaires</h3>
+                        <p>Touchez <strong>Affaires</strong> sur la fiche du véhicule:</p>
+                        <ul>
+                            <li><strong>Date</strong> - Date du déplacement</li>
+                            <li><strong>Odomètre Début / Fin</strong> - Le début est rempli avec l'odomètre actuel; la distance est calculée</li>
+                            <li><strong>Départ</strong> - Rempli avec la dernière destination saisie</li>
+                            <li><strong>Destination</strong> et <strong>Raison</strong> (client, réunion…) - Obligatoires</li>
+                        </ul>
+                        <p>Le bouton Ajouter reste désactivé tant que la destination, la raison ou une distance positive manquent.</p>
+                    </article>
+
+                    <article class="guide-article">
+                        <h3>🏠 Trajet personnel</h3>
+                        <p>Touchez <strong>Personnel</strong> sur la fiche du véhicule. Seuls la date et l'odomètre sont nécessaires; une note est facultative.</p>
+                        <p>Le départ et la destination ne sont pas demandés: pour l'usage personnel, seuls les kilomètres comptent. Si vous changez un trajet d'affaires en trajet personnel, son départ et sa destination sont effacés à l'enregistrement.</p>
+                    </article>
+
+                    <article class="guide-article">
+                        <h3>🛣️ Liste des trajets</h3>
+                        <ul>
+                            <li><strong>Filtre</strong> - Tous, Affaires ou Personnel</li>
+                            <li><strong>Modifier</strong> - Touchez un trajet</li>
+                            <li><strong>Supprimer</strong> - Glissez un trajet vers la gauche</li>
+                            <li><strong>+</strong> - Ajoute un trajet, de type Personnel par défaut</li>
+                        </ul>
+                        <p>L'<strong>odomètre actuel</strong> du véhicule est la plus haute lecture de fin parmi vos trajets, ou l'odomètre initial s'il est plus élevé.</p>
+                    </article>
+
+                    <article class="guide-article">
+                        <h3>📅 Disponibilité (voiture de fonction)</h3>
+                        <p>Une voiture de fonction est considérée à votre disposition chaque jour depuis sa date d'attribution. Dans <strong>Disponibilité</strong>, ajoutez les périodes où elle ne l'était pas: remise à l'employeur pendant les vacances, un congé, etc.</p>
+                        <ul>
+                            <li><strong>Jours dans la période</strong> - De la date d'attribution (ou du 1er janvier) jusqu'à aujourd'hui (ou au 31 décembre)</li>
+                            <li><strong>Jours non disponibles</strong> - Total de vos périodes; les chevauchements ne sont comptés qu'une fois</li>
+                            <li><strong>Jours disponibles</strong> - La différence, utilisée pour les frais pour droit d'usage</li>
+                        </ul>
+                    </article>
+
+                    <article class="guide-article">
+                        <h3>📈 Sommaire annuel</h3>
+                        <p>Choisissez une année ou <strong>Toutes les années</strong>:</p>
+                        <ul>
+                            <li><strong>Kilométrage</strong> - Affaires, personnel, total et pourcentage d'usage d'affaires</li>
+                            <li><strong>Remboursement</strong> (voiture personnelle avec un taux) - Km d'affaires × taux</li>
+                            <li><strong>Statistiques</strong> - Nombre de trajets et distance moyenne</li>
+                            <li><strong>Comparatif par année</strong> - Dès que vos trajets couvrent plus d'une année</li>
+                        </ul>
+                    </article>
+
+                    <article class="guide-article">
+                        <h3>🧮 Frais pour droit d'usage</h3>
+                        <p>Pour une voiture de fonction, le Sommaire annuel affiche les données utiles au calcul de la réduction des frais pour droit d'usage:</p>
+                        <ul>
+                            <li><strong>Périodes de 30 jours</strong> - Jours disponibles ÷ 30, arrondi à l'entier le plus près</li>
+                            <li><strong>Plafond km personnels</strong> - 1 667 km × périodes de 30 jours</li>
+                            <li><strong>Usage d'affaires &gt; 50 %</strong> - Condition pour avoir droit à la réduction</li>
+                            <li><strong>Facteur de réduction</strong> - Km personnels ÷ plafond, au maximum 1 (1 = aucune réduction)</li>
+                        </ul>
+                        <p>Ces calculs sont indicatifs. Validez-les auprès de votre employeur ou de votre comptable.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" class="section">
+            <div class="container">
+                <h2>Questions fréquentes</h2>
+
+                <div class="faq-list">
+                    <details class="faq-item">
+                        <summary>Pourquoi le départ et la destination ne sont-ils pas demandés pour un trajet personnel?</summary>
+                        <p>Le registre exigé par l'ARC et Revenu Québec détaille les trajets d'affaires. Pour l'usage personnel, seul le nombre de kilomètres compte.</p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Pourquoi ne puis-je pas enregistrer mon trajet d'affaires?</summary>
+                        <p>Un trajet d'affaires exige une destination, une raison et une lecture de fin d'odomètre supérieure à celle du début. Un message sous la section concernée indique ce qui manque.</p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Ma voiture de fonction était au garage ou je l'ai remise pendant mes vacances. Que faire?</summary>
+                        <p>Ajoutez une période d'indisponibilité dans Disponibilité. Ces jours sont retirés des jours disponibles et réduisent le plafond de km personnels.</p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Qu'est-ce que le facteur de réduction?</summary>
+                        <p>Si l'usage d'affaires dépasse 50 %, les frais pour droit d'usage peuvent être réduits selon le ratio km personnels ÷ (1 667 km × périodes de 30 jours). Un facteur de 1 signifie aucune réduction. Le calcul est indicatif.</p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Puis-je suivre plusieurs véhicules?</summary>
+                        <p>Oui. Ajoutez-les avec le bouton + de la liste ou le menu Modifier → Ajouter un véhicule. Les véhicules sont regroupés par type dans la liste.</p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Que se passe-t-il si je supprime un véhicule?</summary>
+                        <p>Ses trajets et ses périodes d'indisponibilité sont supprimés avec lui.</p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Mes données se synchronisent-elles entre iPhone et Mac?</summary>
+                        <p>Non. Les données sont enregistrées uniquement sur l'appareil.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>MyVehicule - Registre de kilométrage affaires et personnel</p>
+            <p class="footer-links">
+                <a href="index.html">Français</a> |
+                <a href="en/index.html">English</a>
+            </p>
+        </div>
+    </footer>
+</body>
+</html>

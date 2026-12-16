@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyVehicule - Documentation</title>
+    <link rel="icon" type="image/png" href="../images/favicon.png">
+    <link rel="apple-touch-icon" href="../images/favicon.png">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <img src="../images/favicon.png" alt="MyVehicule" class="logo-icon">
+                <span>MyVehicule</span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="#features">Features</a></li>
+                <li><a href="#guide">Guide</a></li>
+                <li><a href="#faq">FAQ</a></li>
+            </ul>
+            <div class="nav-lang">
+                <a href="../index.html">FR</a>
+                <span>|</span>
+                <a href="index.html" class="active">EN</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <img src="../images/favicon.png" alt="MyVehicule" class="hero-icon">
+            <h1>MyVehicule</h1>
+            <p class="hero-subtitle">Your business and personal mileage log</p>
+            <p class="hero-description">
+                iOS, iPadOS and macOS app to log your trips, separate business use
+                from personal use and track the availability of your company car.
+            </p>
+            <div class="hero-badges">
+                <span class="badge">iOS</span>
+                <span class="badge">iPadOS</span>
+                <span class="badge">macOS</span>
+                <span class="badge">Company or personal car</span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="features" class="section">
+            <div class="container">
+                <h2>Features</h2>
+
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">🚗</div>
+                        <h3>Multiple vehicles</h3>
+                        <p>Company car or personal car, each with its own odometer, trips and statistics.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">💼</div>
+                        <h3>Business trips</h3>
+                        <p>Date, odometer, start, destination and reason: the details required by the CRA and Revenu Québec.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">🏠</div>
+                        <h3>Personal trips</h3>
+                        <p>Only the kilometres matter: quick entry with an optional note.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">⚡</div>
+                        <h3>One-tap entry</h3>
+                        <p>Business and Personal buttons right on the vehicle screen. The starting odometer is already filled in.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">📊</div>
+                        <h3>This year</h3>
+                        <p>Business and personal kilometres for the year, with a split bar.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">📅</div>
+                        <h3>Availability</h3>
+                        <p>For a company car: periods when the car was not available to you, and available days.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">🧮</div>
+                        <h3>Standby charge</h3>
+                        <p>30-day periods, personal km threshold and reduction factor, for information only.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">💵</div>
+                        <h3>Reimbursement</h3>
+                        <p>For a personal car: estimated amount based on your rate per business km.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">📈</div>
+                        <h3>Annual summary</h3>
+                        <p>By year or for all years, business-use percentage and year-over-year comparison.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="guide" class="section section-alt">
+            <div class="container">
+                <h2>User guide</h2>
+
+                <div class="guide-content">
+                    <article class="guide-article">
+                        <h3>🌐 About the language</h3>
+                        <p>The app is in French. This guide gives the French names of screens and buttons in quotes, for example « Affaires » (Business) and « Personnel » (Personal).</p>
+                    </article>
+
+                    <article class="guide-article">
+                        <h3>🚗 Add a vehicle</h3>
+                        <p>On first launch, tap « Ajouter un véhicule ». After that, use the <strong>+</strong> button in the list or the « Modifier » → « Ajouter un véhicule » menu on a vehicle screen.</p>
+                        <ul>
+                            <li><strong>Type</strong> - Company car (provided by your employer) or personal car</li>
+                            <li><strong>Details</strong> - Name, make, model, year and licence plate. A name, make or model is enough.</li>
+                            <li><strong>Initial odometer</strong> - The odometer reading when you start using the app</li>
+                            <li><strong>Assigned on</strong> (company car) - The date the car was made available to you</li>
+                            <li><strong>Rate per km</strong> (personal car) - Reimbursement rate for business km, optional</li>
+                        </ul>
+                        <p>If there is only one vehicle, the app opens its screen directly at launch.</p>
+                    </article>
+
+                    <article class="guide-article">
+                        <h3>📋 Vehicle screen</h3>
+                        <ul>
+                            <li><strong>« Informations »</strong> - Current odometer and assignment date. Tap « Détails » to see the type, make, model and plate.</li>
+                            <li><strong>« Cette année »</strong> (This year) - Business and personal km for the current year, split bar and, for a company car, available days</li>
+                            <li><strong>« Kilométrage »</strong> (Mileage) - « Affaires » and « Personnel » buttons to add a trip, then Trips, Availability and Annual summary</li>
+                        </ul>
+                        <p>The « Modifier » (Edit) menu lets you edit this vehicle or add another one.</p>
+                    </article>
+
+                    <article class="guide-article">
+                        <h3>💼 Business trip</h3>
+                        <p>Tap « Affaires » on the vehicle screen:</p>
+                        <ul>
+                            <li><strong>Date</strong> - Date of the trip</li>
+                            <li><strong>Odometer start / end</strong> - The start is filled with the current odometer; the distance is calculated</li>
+                            <li><strong>Start location</strong> - Filled with the last destination entered</li>
+                            <li><strong>Destination</strong> and <strong>Reason</strong> (client, meeting…) - Required</li>
+                        </ul>
+                        <p>The Add button stays disabled until the destination, the reason and a positive distance are entered.</p>
+                    </article>
+
+                    <article class="guide-article">
+                        <h3>🏠 Personal trip</h3>
+                        <p>Tap « Personnel » on the vehicle screen. Only the date and odometer are needed; a note is optional.</p>
+                        <p>Start and destination are not requested: for personal use, only the kilometres matter. If you change a business trip to personal, its start and destination are cleared when you save.</p>
+                    </article>
+
+                    <article class="guide-article">
+                        <h3>🛣️ Trip list</h3>
+                        <ul>
+                            <li><strong>Filter</strong> - All, Business or Personal</li>
+                            <li><strong>Edit</strong> - Tap a trip</li>
+                            <li><strong>Delete</strong> - Swipe a trip to the left</li>
+                            <li><strong>+</strong> - Adds a trip, Personal by default</li>
+                        </ul>
+                        <p>The vehicle's <strong>current odometer</strong> is the highest end reading among your trips, or the initial odometer if it is higher.</p>
+                    </article>
+
+                    <article class="guide-article">
+                        <h3>📅 Availability (company car)</h3>
+                        <p>A company car is considered available to you every day since its assignment date. In « Disponibilité » (Availability), add the periods when it was not: returned to your employer during vacation, a leave, etc.</p>
+                        <ul>
+                            <li><strong>Days in period</strong> - From the assignment date (or January 1) to today (or December 31)</li>
+                            <li><strong>Unavailable days</strong> - Total of your periods; overlaps are counted only once</li>
+                            <li><strong>Available days</strong> - The difference, used for the standby charge</li>
+                        </ul>
+                    </article>
+
+                    <article class="guide-article">
+                        <h3>📈 Annual summary</h3>
+                        <p>Choose a year or « Toutes les années » (All years):</p>
+                        <ul>
+                            <li><strong>Mileage</strong> - Business, personal, total and business-use percentage</li>
+                            <li><strong>Reimbursement</strong> (personal car with a rate) - Business km × rate</li>
+                            <li><strong>Statistics</strong> - Number of trips and average distance</li>
+                            <li><strong>Year comparison</strong> - As soon as your trips span more than one year</li>
+                        </ul>
+                    </article>
+
+                    <article class="guide-article">
+                        <h3>🧮 Standby charge</h3>
+                        <p>For a company car, the annual summary shows the figures used to calculate the standby charge reduction:</p>
+                        <ul>
+                            <li><strong>30-day periods</strong> - Available days ÷ 30, rounded to the nearest whole number</li>
+                            <li><strong>Personal km threshold</strong> - 1,667 km × 30-day periods</li>
+                            <li><strong>Business use &gt; 50%</strong> - Condition to qualify for the reduction</li>
+                            <li><strong>Reduction factor</strong> - Personal km ÷ threshold, at most 1 (1 = no reduction)</li>
+                        </ul>
+                        <p>These calculations are for information only. Confirm them with your employer or accountant.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" class="section">
+            <div class="container">
+                <h2>Frequently asked questions</h2>
+
+                <div class="faq-list">
+                    <details class="faq-item">
+                        <summary>Why aren't start and destination requested for a personal trip?</summary>
+                        <p>The log required by the CRA and Revenu Québec details business trips. For personal use, only the number of kilometres matters.</p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Why can't I save my business trip?</summary>
+                        <p>A business trip requires a destination, a reason and an end odometer reading higher than the start. A message under the relevant section shows what is missing.</p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>My company car was at the garage, or I returned it during my vacation. What should I do?</summary>
+                        <p>Add an unavailability period in « Disponibilité ». Those days are removed from available days and lower the personal km threshold.</p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>What is the reduction factor?</summary>
+                        <p>If business use is over 50%, the standby charge can be reduced by the ratio personal km ÷ (1,667 km × 30-day periods). A factor of 1 means no reduction. The calculation is for information only.</p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Can I track several vehicles?</summary>
+                        <p>Yes. Add them with the + button in the list or the « Modifier » → « Ajouter un véhicule » menu. Vehicles are grouped by type in the list.</p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>What happens if I delete a vehicle?</summary>
+                        <p>Its trips and unavailability periods are deleted with it.</p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Does my data sync between iPhone and Mac?</summary>
+                        <p>No. Data is stored only on the device.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>MyVehicule - Business and personal mileage log</p>
+            <p class="footer-links">
+                <a href="../index.html">Français</a> |
+                <a href="index.html">English</a>
+            </p>
+        </div>
+    </footer>
+</body>
+</html>
