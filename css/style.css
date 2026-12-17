@@ -273,6 +273,47 @@ a.feature-card:focus-visible {
     animation: guide-highlight 1.6s ease-out;
 }
 
+/* Exemples de registre PDF : aperçu de la page sommaire, cliquable vers le PDF */
+.report-examples {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 24px;
+    margin-top: 20px;
+}
+
+.report-example {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    color: var(--text-color);
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.95rem;
+}
+
+.report-example img {
+    width: 100%;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    box-shadow: var(--card-shadow);
+    transition: transform 0.2s;
+}
+
+.report-example:hover img,
+.report-example:focus-visible img {
+    transform: translateY(-4px);
+}
+
+.report-example:hover span,
+.report-example:focus-visible span {
+    color: var(--primary-color);
+}
+
+.report-note {
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+}
+
 @keyframes guide-highlight {
     from { box-shadow: 0 0 0 3px var(--primary-color); }
     to { box-shadow: var(--card-shadow); }
