@@ -20,6 +20,11 @@
     --card-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
 }
 
+/* Défilement doux vers les articles du guide et les sections du menu */
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
     line-height: 1.6;
@@ -214,6 +219,24 @@ body {
     box-shadow: var(--card-shadow);
 }
 
+/* Cartes cliquables : elles mènent à l'article du guide correspondant */
+a.feature-card {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+a.feature-card:hover h3,
+a.feature-card:focus-visible h3 {
+    color: var(--primary-color);
+}
+
+a.feature-card:focus-visible {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 2px;
+}
+
 .feature-icon {
     font-size: 2.5rem;
     margin-bottom: 16px;
@@ -241,6 +264,18 @@ body {
     border-radius: 16px;
     padding: 32px;
     box-shadow: var(--card-shadow);
+    /* Laisse la place à la barre de navigation fixe quand on arrive sur l'article */
+    scroll-margin-top: 90px;
+}
+
+/* Article atteint depuis une carte de fonctionnalité : brève mise en évidence */
+.guide-article:target {
+    animation: guide-highlight 1.6s ease-out;
+}
+
+@keyframes guide-highlight {
+    from { box-shadow: 0 0 0 3px var(--primary-color); }
+    to { box-shadow: var(--card-shadow); }
 }
 
 .guide-article h3 {
