@@ -38,7 +38,8 @@
             <p class="hero-subtitle">Votre registre de kilométrage affaires et personnel</p>
             <p class="hero-description">
                 Application iOS, iPadOS et macOS pour noter vos trajets, séparer l'usage d'affaires
-                de l'usage personnel et suivre la disponibilité de votre voiture de fonction.
+                de l'usage personnel, estimer l'avantage imposable de votre voiture de fonction
+                ou calculer les frais déductibles de votre voiture personnelle.
             </p>
             <div class="hero-badges">
                 <span class="badge">iOS</span>
@@ -94,8 +95,14 @@
 
                     <div class="feature-card">
                         <div class="feature-icon">🧮</div>
-                        <h3>Frais pour droit d'usage</h3>
-                        <p>Périodes de 30 jours, plafond de km personnels et facteur de réduction, à titre indicatif.</p>
+                        <h3>Avantage imposable</h3>
+                        <p>Pour une voiture de fonction louée: frais pour droit d'usage, avantage relatif au fonctionnement et total, à titre indicatif.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">🧾</div>
+                        <h3>Dépenses</h3>
+                        <p>Pour une voiture personnelle de travailleur autonome: vos reçus par catégorie et la part déductible selon votre usage d'affaires.</p>
                     </div>
 
                     <div class="feature-card">
@@ -113,7 +120,7 @@
                     <div class="feature-card">
                         <div class="feature-icon">☁️</div>
                         <h3>Sauvegarde</h3>
-                        <p>Sauvegardez toutes vos données en JSON sur iCloud Drive et restaurez-les sur le même appareil ou un autre.</p>
+                        <p>Sauvegardez toutes vos données (véhicules, trajets, disponibilité et dépenses) en JSON sur iCloud Drive et restaurez-les sur le même appareil ou un autre.</p>
                     </div>
                 </div>
             </div>
@@ -132,6 +139,7 @@
                             <li><strong>Informations</strong> - Nom, marque, modèle, année et plaque. Un nom, une marque ou un modèle suffit.</li>
                             <li><strong>Odomètre initial</strong> - La lecture de l'odomètre au moment où vous commencez à utiliser l'app</li>
                             <li><strong>Attribuée le</strong> (voiture de fonction) - Date à laquelle la voiture a été mise à votre disposition</li>
+                            <li><strong>Coût de location mensuel</strong> (voiture de fonction) - Montant que l'employeur paie chaque mois pour louer la voiture, taxes incluses, sans les assurances. Sert au calcul de l'avantage imposable.</li>
                             <li><strong>Taux par km</strong> (voiture personnelle) - Taux de remboursement pour les km d'affaires, facultatif</li>
                         </ul>
                         <p>S'il n'y a qu'un seul véhicule, l'app ouvre directement sa fiche au lancement.</p>
@@ -142,7 +150,8 @@
                         <ul>
                             <li><strong>Informations</strong> - Odomètre actuel et date d'attribution. Touchez <strong>Détails</strong> pour voir le type, la marque, le modèle et la plaque.</li>
                             <li><strong>Cette année</strong> - Km d'affaires et personnels de l'année en cours, barre de répartition et, pour une voiture de fonction, jours de disponibilité</li>
-                            <li><strong>Kilométrage</strong> - Boutons <strong>Affaires</strong> et <strong>Personnel</strong> pour ajouter un trajet, puis Trajets, Disponibilité et Sommaire annuel</li>
+                            <li><strong>Kilométrage</strong> - Boutons <strong>Affaires</strong> et <strong>Personnel</strong> pour ajouter un trajet, puis Trajets, Dépenses (voiture personnelle), Disponibilité (voiture de fonction) et Sommaire annuel</li>
+                            <li><strong>Documentation</strong> - Au bas de la fiche, ouvre cette page dans Safari</li>
                         </ul>
                         <p>Le menu <strong>Modifier</strong> permet de modifier ce véhicule, d'en ajouter un autre, ou de sauvegarder et restaurer vos données.</p>
                     </article>
@@ -187,10 +196,24 @@
                     </article>
 
                     <article class="guide-article">
+                        <h3>🧾 Dépenses (voiture personnelle)</h3>
+                        <p>Si vous êtes travailleur autonome et utilisez votre propre voiture, vous n'avez pas d'avantage imposable: vous <strong>déduisez</strong> plutôt la part d'affaires de vos frais de véhicule réels. Dans <strong>Dépenses</strong>, sur la fiche du véhicule, notez chaque reçu:</p>
+                        <ul>
+                            <li><strong>Date</strong>, <strong>montant</strong> (taxes incluses) et <strong>note</strong> facultative (station, garage…)</li>
+                            <li><strong>Catégorie</strong> - Carburant, assurances, entretien et réparations, immatriculation et permis, intérêts sur le prêt, frais de location, déduction pour amortissement (DPA), stationnement pour affaires ou autre</li>
+                            <li><strong>Modifier</strong> - Touchez une dépense. <strong>Supprimer</strong> - Glissez-la vers la gauche.</li>
+                        </ul>
+                        <p>Pour l'année choisie, l'écran affiche le total des dépenses, votre pourcentage d'usage d'affaires et la <strong>part déductible</strong>: dépenses × pourcentage d'usage d'affaires. Le stationnement pour affaires est déductible en entier.</p>
+                        <p>Les intérêts sur le prêt et les frais de location sont plafonnés par l'ARC et Revenu Québec; l'app n'applique pas ces plafonds. La DPA suit ses propres règles: entrez le montant établi avec votre comptable. Conservez vos reçus avec votre registre des déplacements.</p>
+                    </article>
+
+                    <article class="guide-article">
                         <h3>📈 Sommaire annuel</h3>
                         <p>Choisissez une année ou <strong>Toutes les années</strong>:</p>
                         <ul>
                             <li><strong>Kilométrage</strong> - Affaires, personnel, total et pourcentage d'usage d'affaires</li>
+                            <li><strong>Avantage imposable</strong> (voiture de fonction) - Voir ci-dessous</li>
+                            <li><strong>Frais de véhicule déductibles</strong> (voiture personnelle) - Total des dépenses par catégorie, total et part déductible</li>
                             <li><strong>Remboursement</strong> (voiture personnelle avec un taux) - Km d'affaires × taux</li>
                             <li><strong>Statistiques</strong> - Nombre de trajets et distance moyenne</li>
                             <li><strong>Comparatif par année</strong> - Dès que vos trajets couvrent plus d'une année</li>
@@ -198,14 +221,19 @@
                     </article>
 
                     <article class="guide-article">
-                        <h3>🧮 Frais pour droit d'usage</h3>
-                        <p>Pour une voiture de fonction, le Sommaire annuel affiche les données utiles au calcul de la réduction des frais pour droit d'usage:</p>
+                        <h3>🧮 Avantage imposable (voiture de fonction)</h3>
+                        <p>Pour une voiture de fonction louée par l'employeur, la section <strong>Avantage imposable</strong> du Sommaire annuel détaille le calcul pour l'année choisie:</p>
                         <ul>
-                            <li><strong>Périodes de 30 jours</strong> - Jours disponibles ÷ 30, arrondi à l'entier le plus près</li>
+                            <li><strong>Jours disponibles</strong> et <strong>périodes de 30 jours</strong> - Jours disponibles ÷ 30, arrondi à l'entier le plus près</li>
                             <li><strong>Plafond km personnels</strong> - 1 667 km × périodes de 30 jours</li>
                             <li><strong>Usage d'affaires &gt; 50 %</strong> - Condition pour avoir droit à la réduction</li>
                             <li><strong>Facteur de réduction</strong> - Km personnels ÷ plafond, au maximum 1 (1 = aucune réduction)</li>
+                            <li><strong>Coût de location pour la période</strong> - Coût de location mensuel × 12, au prorata des jours de disponibilité de l'année</li>
+                            <li><strong>Frais pour droit d'usage</strong> - ⅔ du coût de location pour la période × facteur de réduction</li>
+                            <li><strong>Avantage relatif au fonctionnement</strong> - Km personnels × taux prescrit de l'année (0,33 $ en 2024, 0,34 $ en 2025 et 2026)</li>
+                            <li><strong>Avantage imposable</strong> - Total des deux</li>
                         </ul>
+                        <p>Entrez d'abord le <strong>coût de location mensuel</strong> dans la fiche du véhicule (Modifier → Modifier ce véhicule). Les montants que vous remboursez à votre employeur ne sont pas encore déduits.</p>
                         <p>Ces calculs sont indicatifs. Validez-les auprès de votre employeur ou de votre comptable.</p>
                     </article>
 
@@ -213,8 +241,8 @@
                         <h3>☁️ Sauvegarde et restauration</h3>
                         <p>Les actions se trouvent dans le menu <strong>…</strong> de la liste des véhicules et dans le menu <strong>Modifier</strong> de la fiche d'un véhicule.</p>
                         <ul>
-                            <li><strong>Sauvegarder sur iCloud Drive…</strong> - Enregistre tous vos véhicules, trajets et périodes d'indisponibilité dans un fichier JSON (<code>MyVehicule-Backup-AAAA-MM-JJ.json</code>). Choisissez iCloud Drive, ou un autre emplacement, dans la fenêtre qui s'ouvre.</li>
-                            <li><strong>Restaurer à partir d'une sauvegarde…</strong> - Choisissez un fichier de sauvegarde. L'app affiche sa date et le nombre de véhicules et de trajets, puis demande confirmation.</li>
+                            <li><strong>Sauvegarder sur iCloud Drive…</strong> - Enregistre tous vos véhicules, trajets, périodes d'indisponibilité et dépenses dans un fichier JSON (<code>MyVehicule-Backup-AAAA-MM-JJ.json</code>). Choisissez iCloud Drive, ou un autre emplacement, dans la fenêtre qui s'ouvre.</li>
+                            <li><strong>Restaurer à partir d'une sauvegarde…</strong> - Choisissez un fichier de sauvegarde. L'app affiche sa date, chaque véhicule avec son type (par exemple « • MLB — Voiture de fonction ») et le nombre de trajets, puis demande confirmation. Vérifiez ces informations pour vous assurer de restaurer le bon fichier.</li>
                         </ul>
                         <p><strong>Attention:</strong> la restauration <strong>remplace</strong> toutes les données de l'appareil par celles du fichier. Faites d'abord une sauvegarde si vous voulez pouvoir revenir en arrière.</p>
                         <p>Sur un nouvel appareil sans véhicule, le bouton <strong>Restaurer à partir d'une sauvegarde…</strong> est aussi proposé sur l'écran d'accueil.</p>
@@ -249,13 +277,23 @@
                     </details>
 
                     <details class="faq-item">
+                        <summary>Pourquoi mon avantage imposable est-il à 0 $?</summary>
+                        <p>Le calcul des frais pour droit d'usage a besoin du coût de location mensuel de la voiture. Entrez-le dans Modifier → Modifier ce véhicule. Choisissez aussi une année précise dans le Sommaire annuel: le calcul ne se fait pas sur « Toutes les années ».</p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Je suis travailleur autonome avec ma propre voiture. Ai-je un avantage imposable?</summary>
+                        <p>Non. L'avantage imposable vise les employés qui reçoivent une voiture ou une allocation de leur employeur. Un travailleur autonome déduit plutôt la part d'affaires de ses frais réels (formulaire T2125 au fédéral, TP-80 au Québec). Notez vos reçus dans Dépenses: l'app calcule la part déductible. Les taux par km de l'ARC ne s'appliquent pas aux travailleurs autonomes.</p>
+                    </details>
+
+                    <details class="faq-item">
                         <summary>Puis-je suivre plusieurs véhicules?</summary>
                         <p>Oui. Ajoutez-les avec le bouton + de la liste ou le menu Modifier → Ajouter un véhicule. Les véhicules sont regroupés par type dans la liste.</p>
                     </details>
 
                     <details class="faq-item">
                         <summary>Que se passe-t-il si je supprime un véhicule?</summary>
-                        <p>Ses trajets et ses périodes d'indisponibilité sont supprimés avec lui.</p>
+                        <p>Ses trajets, ses périodes d'indisponibilité et ses dépenses sont supprimés avec lui.</p>
                     </details>
 
                     <details class="faq-item">

@@ -38,7 +38,8 @@
             <p class="hero-subtitle">Your business and personal mileage log</p>
             <p class="hero-description">
                 iOS, iPadOS and macOS app to log your trips, separate business use
-                from personal use and track the availability of your company car.
+                from personal use, estimate the taxable benefit of your company car
+                or calculate the deductible expenses of your personal car.
             </p>
             <div class="hero-badges">
                 <span class="badge">iOS</span>
@@ -94,8 +95,14 @@
 
                     <div class="feature-card">
                         <div class="feature-icon">🧮</div>
-                        <h3>Standby charge</h3>
-                        <p>30-day periods, personal km threshold and reduction factor, for information only.</p>
+                        <h3>Taxable benefit</h3>
+                        <p>For a leased company car: standby charge, operating cost benefit and total, for information only.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">🧾</div>
+                        <h3>Expenses</h3>
+                        <p>For a self-employed worker's personal car: your receipts by category and the deductible portion based on your business use.</p>
                     </div>
 
                     <div class="feature-card">
@@ -113,7 +120,7 @@
                     <div class="feature-card">
                         <div class="feature-icon">☁️</div>
                         <h3>Backup</h3>
-                        <p>Back up all your data as JSON to iCloud Drive and restore it on the same device or another one.</p>
+                        <p>Back up all your data (vehicles, trips, availability and expenses) as JSON to iCloud Drive and restore it on the same device or another one.</p>
                     </div>
                 </div>
             </div>
@@ -137,6 +144,7 @@
                             <li><strong>Details</strong> - Name, make, model, year and licence plate. A name, make or model is enough.</li>
                             <li><strong>Initial odometer</strong> - The odometer reading when you start using the app</li>
                             <li><strong>Assigned on</strong> (company car) - The date the car was made available to you</li>
+                            <li><strong>Monthly lease cost</strong> (company car) - The amount your employer pays each month to lease the car, taxes included, excluding insurance. Used to calculate the taxable benefit.</li>
                             <li><strong>Rate per km</strong> (personal car) - Reimbursement rate for business km, optional</li>
                         </ul>
                         <p>If there is only one vehicle, the app opens its screen directly at launch.</p>
@@ -147,7 +155,8 @@
                         <ul>
                             <li><strong>Information</strong> - Current odometer and assignment date. Tap <strong>Details</strong> to see the type, make, model and plate.</li>
                             <li><strong>This Year</strong> - Business and personal km for the current year, split bar and, for a company car, available days</li>
-                            <li><strong>Mileage</strong> - <strong>Business</strong> and <strong>Personal</strong> buttons to add a trip, then Trips, Availability and Annual Summary</li>
+                            <li><strong>Mileage</strong> - <strong>Business</strong> and <strong>Personal</strong> buttons to add a trip, then Trips, Expenses (personal car), Availability (company car) and Annual Summary</li>
+                            <li><strong>Documentation</strong> - At the bottom of the screen, opens this page in Safari</li>
                         </ul>
                         <p>The <strong>Edit</strong> menu lets you edit this vehicle, add another one, or back up and restore your data.</p>
                     </article>
@@ -192,10 +201,24 @@
                     </article>
 
                     <article class="guide-article">
+                        <h3>🧾 Expenses (personal car)</h3>
+                        <p>If you are self-employed and use your own car, you have no taxable benefit: instead, you <strong>deduct</strong> the business share of your actual vehicle expenses. In <strong>Expenses</strong>, on the vehicle screen, record each receipt:</p>
+                        <ul>
+                            <li><strong>Date</strong>, <strong>amount</strong> (taxes included) and an optional <strong>note</strong> (station, garage…)</li>
+                            <li><strong>Category</strong> - Fuel, insurance, maintenance and repairs, registration and licence, loan interest, lease payments, capital cost allowance (CCA), business parking or other</li>
+                            <li><strong>Edit</strong> - Tap an expense. <strong>Delete</strong> - Swipe it to the left.</li>
+                        </ul>
+                        <p>For the chosen year, the screen shows the total expenses, your business-use percentage and the <strong>deductible portion</strong>: expenses × business-use percentage. Business parking is fully deductible.</p>
+                        <p>The CRA and Revenu Québec limit loan interest and lease payments; the app doesn't apply these limits. CCA follows its own rules: enter the amount worked out with your accountant. Keep your receipts with your trip log.</p>
+                    </article>
+
+                    <article class="guide-article">
                         <h3>📈 Annual summary</h3>
                         <p>Choose a year or <strong>All Years</strong>:</p>
                         <ul>
                             <li><strong>Mileage</strong> - Business, personal, total and business-use percentage</li>
+                            <li><strong>Taxable Benefit</strong> (company car) - See below</li>
+                            <li><strong>Deductible Vehicle Expenses</strong> (personal car) - Expenses by category, total and deductible portion</li>
                             <li><strong>Reimbursement</strong> (personal car with a rate) - Business km × rate</li>
                             <li><strong>Statistics</strong> - Number of trips and average distance</li>
                             <li><strong>Year comparison</strong> - As soon as your trips span more than one year</li>
@@ -203,14 +226,19 @@
                     </article>
 
                     <article class="guide-article">
-                        <h3>🧮 Standby charge</h3>
-                        <p>For a company car, the annual summary shows the figures used to calculate the standby charge reduction:</p>
+                        <h3>🧮 Taxable benefit (company car)</h3>
+                        <p>For a company car leased by your employer, the <strong>Taxable Benefit</strong> section of the annual summary details the calculation for the chosen year:</p>
                         <ul>
-                            <li><strong>30-day periods</strong> - Available days ÷ 30, rounded to the nearest whole number</li>
+                            <li><strong>Available days</strong> and <strong>30-day periods</strong> - Available days ÷ 30, rounded to the nearest whole number</li>
                             <li><strong>Personal km threshold</strong> - 1,667 km × 30-day periods</li>
                             <li><strong>Business use &gt; 50%</strong> - Condition to qualify for the reduction</li>
                             <li><strong>Reduction factor</strong> - Personal km ÷ threshold, at most 1 (1 = no reduction)</li>
+                            <li><strong>Lease cost for the period</strong> - Monthly lease cost × 12, prorated to the days the car was available during the year</li>
+                            <li><strong>Standby charge</strong> - ⅔ of the lease cost for the period × reduction factor</li>
+                            <li><strong>Operating cost benefit</strong> - Personal km × the prescribed rate for the year ($0.33 in 2024, $0.34 in 2025 and 2026)</li>
+                            <li><strong>Taxable benefit</strong> - The total of both</li>
                         </ul>
+                        <p>First enter the <strong>monthly lease cost</strong> in the vehicle form (Edit → Edit This Vehicle). Amounts you repay your employer are not deducted yet.</p>
                         <p>These calculations are for information only. Confirm them with your employer or accountant.</p>
                     </article>
 
@@ -218,8 +246,8 @@
                         <h3>☁️ Backup and restore</h3>
                         <p>The actions are in the <strong>…</strong> menu of the vehicle list and in the <strong>Edit</strong> menu of a vehicle screen.</p>
                         <ul>
-                            <li><strong>Back Up to iCloud Drive…</strong> - Saves all your vehicles, trips and unavailability periods to a JSON file (<code>MyVehicule-Backup-YYYY-MM-DD.json</code>). Choose iCloud Drive, or another location, in the window that opens.</li>
-                            <li><strong>Restore from Backup…</strong> - Choose a backup file. The app shows its date and the number of vehicles and trips, then asks you to confirm.</li>
+                            <li><strong>Back Up to iCloud Drive…</strong> - Saves all your vehicles, trips, unavailability periods and expenses to a JSON file (<code>MyVehicule-Backup-YYYY-MM-DD.json</code>). Choose iCloud Drive, or another location, in the window that opens.</li>
+                            <li><strong>Restore from Backup…</strong> - Choose a backup file. The app shows its date, each vehicle with its type (for example “• MLB — Company car”) and the number of trips, then asks you to confirm. Check these details to make sure you're restoring the right file.</li>
                         </ul>
                         <p><strong>Warning:</strong> restoring <strong>replaces</strong> all data on the device with the contents of the file. Make a backup first if you want to be able to go back.</p>
                         <p>On a new device with no vehicles, <strong>Restore from Backup…</strong> is also offered on the home screen.</p>
@@ -254,13 +282,23 @@
                     </details>
 
                     <details class="faq-item">
+                        <summary>Why is my taxable benefit $0?</summary>
+                        <p>The standby charge needs the car's monthly lease cost. Enter it in Edit → Edit This Vehicle. Also choose a specific year in the annual summary: the calculation isn't done for “All Years”.</p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>I'm self-employed and use my own car. Do I have a taxable benefit?</summary>
+                        <p>No. The taxable benefit applies to employees who receive a car or an allowance from their employer. A self-employed worker instead deducts the business share of actual expenses (form T2125 federally, TP-80 in Quebec). Record your receipts in Expenses: the app calculates the deductible portion. The CRA per-km rates don't apply to self-employed workers.</p>
+                    </details>
+
+                    <details class="faq-item">
                         <summary>Can I track several vehicles?</summary>
                         <p>Yes. Add them with the + button in the list or the Edit → Add a Vehicle menu. Vehicles are grouped by type in the list.</p>
                     </details>
 
                     <details class="faq-item">
                         <summary>What happens if I delete a vehicle?</summary>
-                        <p>Its trips and unavailability periods are deleted with it.</p>
+                        <p>Its trips, unavailability periods and expenses are deleted with it.</p>
                     </details>
 
                     <details class="faq-item">
