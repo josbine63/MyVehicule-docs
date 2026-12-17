@@ -96,13 +96,13 @@
                     <a class="feature-card" href="#taxable-benefit">
                         <div class="feature-icon">🧮</div>
                         <h3>Taxable benefit</h3>
-                        <p>For a leased company car: standby charge, operating cost benefit and total, for information only.</p>
+                        <p>For a leased company car: standby charge, operating cost benefit, amounts repaid to your employer and net total, for information only.</p>
                     </a>
 
                     <a class="feature-card" href="#expenses">
                         <div class="feature-icon">🧾</div>
                         <h3>Expenses</h3>
-                        <p>For a self-employed worker's personal car: your receipts by category and the deductible portion based on your business use.</p>
+                        <p>For a self-employed worker's personal car: your receipts by category and the deductible portion based on your business use, with the limits on interest and lease payments.</p>
                     </a>
 
                     <a class="feature-card" href="#annual-summary">
@@ -126,7 +126,7 @@
                     <a class="feature-card" href="#backup">
                         <div class="feature-icon">☁️</div>
                         <h3>Backup</h3>
-                        <p>Back up all your data (vehicles, trips, availability and expenses) as JSON to iCloud Drive and restore it on the same device or another one.</p>
+                        <p>Back up all your data (vehicles, trips, availability, expenses and repayments) as JSON to iCloud Drive and restore it on the same device or another one.</p>
                     </a>
                 </div>
             </div>
@@ -152,6 +152,7 @@
                             <li><strong>Assigned on</strong> (company car) - The date the car was made available to you</li>
                             <li><strong>Monthly lease cost</strong> (company car) - The amount your employer pays each month to lease the car, taxes included, excluding insurance. Used to calculate the taxable benefit.</li>
                             <li><strong>Rate per km</strong> (personal car) - Reimbursement rate for business km, optional</li>
+                            <li><strong>Acquisition year</strong> (personal car) - The year you bought the car or signed the lease. It sets the limits on deductible loan interest and lease payments.</li>
                         </ul>
                         <p>If there is only one vehicle, the app opens its screen directly at launch.</p>
                     </article>
@@ -215,7 +216,12 @@
                             <li><strong>Edit</strong> - Tap an expense. <strong>Delete</strong> - Swipe it to the left.</li>
                         </ul>
                         <p>For the chosen year, the screen shows the total expenses, your business-use percentage and the <strong>deductible portion</strong>: expenses × business-use percentage. Business parking is fully deductible.</p>
-                        <p>The CRA and Revenu Québec limit loan interest and lease payments; the app doesn't apply these limits. CCA follows its own rules: enter the amount worked out with your accountant. Keep your receipts with your trip log.</p>
+                        <p>The CRA and Revenu Québec limit loan interest and lease payments. The app reduces them to their limit before applying your business percentage; an orange line shows it in the annual summary and in the PDF. The limits depend on the <strong>acquisition year</strong> entered in the vehicle form:</p>
+                        <ul>
+                            <li><strong>Interest</strong> - $300 a month (2021 to 2023), $350 a month (2024 and later), calculated per day over the year</li>
+                            <li><strong>Lease</strong> - $800 (2021), $900 (2022), $950 (2023), $1,050 (2024), $1,100 (2025 and 2026) a month before taxes, × 12, plus GST and QST</li>
+                        </ul>
+                        <p>The CRA's full lease calculation also takes the car's price into account; confirm the amount with your accountant. CCA follows its own rules: enter the amount worked out with your accountant. Keep your receipts with your trip log.</p>
                     </article>
 
                     <article class="guide-article" id="annual-summary">
@@ -224,7 +230,7 @@
                         <ul>
                             <li><strong>Mileage</strong> - Business, personal, total and business-use percentage</li>
                             <li><strong>Taxable Benefit</strong> (company car) - See below</li>
-                            <li><strong>Deductible Vehicle Expenses</strong> (personal car) - Expenses by category, total and deductible portion</li>
+                            <li><strong>Deductible Vehicle Expenses</strong> (personal car) - Expenses by category, limits applied, total and deductible portion</li>
                             <li><strong>Reimbursement</strong> (personal car with a rate) - Business km × rate</li>
                             <li><strong>Statistics</strong> - Number of trips and average distance</li>
                             <li><strong>Year comparison</strong> - As soon as your trips span more than one year</li>
@@ -242,9 +248,12 @@
                             <li><strong>Lease cost for the period</strong> - Monthly lease cost × 12, prorated to the days the car was available during the year</li>
                             <li><strong>Standby charge</strong> - ⅔ of the lease cost for the period × reduction factor</li>
                             <li><strong>Operating cost benefit</strong> - Personal km × the prescribed rate for the year ($0.33 in 2024, $0.34 in 2025 and 2026)</li>
-                            <li><strong>Taxable benefit</strong> - The total of both</li>
+                            <li><strong>Repaid for Use of the Car</strong> and <strong>Repaid for Operating Costs</strong> - Amounts you repaid your employer, entered directly in this section</li>
+                            <li><strong>Taxable benefit</strong> - The total of both, minus repayments (never negative)</li>
                         </ul>
-                        <p>First enter the <strong>monthly lease cost</strong> in the vehicle form (Edit → Edit This Vehicle). Amounts you repay your employer are not deducted yet.</p>
+                        <p>First enter the <strong>monthly lease cost</strong> in the vehicle form (Edit → Edit This Vehicle).</p>
+                        <p>Repayments reduce the benefit: for the use of the car, those paid during the year; for operating costs, those paid by February 14 of the following year. They also appear on the PDF summary page.</p>
+                        <p>If the year's rate hasn't been published yet (for example 2027), the app uses the latest known rate and flags it in orange as estimated.</p>
                         <p>These calculations are for information only. Confirm them with your employer or accountant.</p>
                     </article>
 

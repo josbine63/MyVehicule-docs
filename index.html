@@ -96,13 +96,13 @@
                     <a class="feature-card" href="#taxable-benefit">
                         <div class="feature-icon">🧮</div>
                         <h3>Avantage imposable</h3>
-                        <p>Pour une voiture de fonction louée: frais pour droit d'usage, avantage relatif au fonctionnement et total, à titre indicatif.</p>
+                        <p>Pour une voiture de fonction louée: frais pour droit d'usage, avantage relatif au fonctionnement, remboursements versés à l'employeur et total net, à titre indicatif.</p>
                     </a>
 
                     <a class="feature-card" href="#expenses">
                         <div class="feature-icon">🧾</div>
                         <h3>Dépenses</h3>
-                        <p>Pour une voiture personnelle de travailleur autonome: vos reçus par catégorie et la part déductible selon votre usage d'affaires.</p>
+                        <p>Pour une voiture personnelle de travailleur autonome: vos reçus par catégorie et la part déductible selon votre usage d'affaires, avec les plafonds des intérêts et de la location.</p>
                     </a>
 
                     <a class="feature-card" href="#annual-summary">
@@ -126,7 +126,7 @@
                     <a class="feature-card" href="#backup">
                         <div class="feature-icon">☁️</div>
                         <h3>Sauvegarde</h3>
-                        <p>Sauvegardez toutes vos données (véhicules, trajets, disponibilité et dépenses) en JSON sur iCloud Drive et restaurez-les sur le même appareil ou un autre.</p>
+                        <p>Sauvegardez toutes vos données (véhicules, trajets, disponibilité, dépenses et remboursements) en JSON sur iCloud Drive et restaurez-les sur le même appareil ou un autre.</p>
                     </a>
                 </div>
             </div>
@@ -147,6 +147,7 @@
                             <li><strong>Attribuée le</strong> (voiture de fonction) - Date à laquelle la voiture a été mise à votre disposition</li>
                             <li><strong>Coût de location mensuel</strong> (voiture de fonction) - Montant que l'employeur paie chaque mois pour louer la voiture, taxes incluses, sans les assurances. Sert au calcul de l'avantage imposable.</li>
                             <li><strong>Taux par km</strong> (voiture personnelle) - Taux de remboursement pour les km d'affaires, facultatif</li>
+                            <li><strong>Année d'acquisition</strong> (voiture personnelle) - Année où vous avez acheté la voiture ou signé le bail. Elle détermine les plafonds des intérêts et des frais de location déductibles.</li>
                         </ul>
                         <p>S'il n'y a qu'un seul véhicule, l'app ouvre directement sa fiche au lancement.</p>
                     </article>
@@ -210,7 +211,12 @@
                             <li><strong>Modifier</strong> - Touchez une dépense. <strong>Supprimer</strong> - Glissez-la vers la gauche.</li>
                         </ul>
                         <p>Pour l'année choisie, l'écran affiche le total des dépenses, votre pourcentage d'usage d'affaires et la <strong>part déductible</strong>: dépenses × pourcentage d'usage d'affaires. Le stationnement pour affaires est déductible en entier.</p>
-                        <p>Les intérêts sur le prêt et les frais de location sont plafonnés par l'ARC et Revenu Québec; l'app n'applique pas ces plafonds. La DPA suit ses propres règles: entrez le montant établi avec votre comptable. Conservez vos reçus avec votre registre des déplacements.</p>
+                        <p>Les intérêts sur le prêt et les frais de location sont plafonnés par l'ARC et Revenu Québec. L'app les ramène à leur plafond avant d'appliquer votre pourcentage d'affaires; une ligne orange l'indique dans le Sommaire annuel et dans le PDF. Les plafonds dépendent de l'<strong>année d'acquisition</strong> saisie dans la fiche du véhicule:</p>
+                        <ul>
+                            <li><strong>Intérêts</strong> - 300 $ par mois (2021 à 2023), 350 $ par mois (2024 et après), calculés par jour sur l'année</li>
+                            <li><strong>Location</strong> - 800 $ (2021), 900 $ (2022), 950 $ (2023), 1 050 $ (2024), 1 100 $ (2025 et 2026) par mois avant taxes, × 12, plus la TPS et la TVQ</li>
+                        </ul>
+                        <p>Le calcul complet de l'ARC pour la location tient aussi compte du prix de la voiture; validez le montant avec votre comptable. La DPA suit ses propres règles: entrez le montant établi avec votre comptable. Conservez vos reçus avec votre registre des déplacements.</p>
                     </article>
 
                     <article class="guide-article" id="annual-summary">
@@ -219,7 +225,7 @@
                         <ul>
                             <li><strong>Kilométrage</strong> - Affaires, personnel, total et pourcentage d'usage d'affaires</li>
                             <li><strong>Avantage imposable</strong> (voiture de fonction) - Voir ci-dessous</li>
-                            <li><strong>Frais de véhicule déductibles</strong> (voiture personnelle) - Total des dépenses par catégorie, total et part déductible</li>
+                            <li><strong>Frais de véhicule déductibles</strong> (voiture personnelle) - Total des dépenses par catégorie, plafonds appliqués, total et part déductible</li>
                             <li><strong>Remboursement</strong> (voiture personnelle avec un taux) - Km d'affaires × taux</li>
                             <li><strong>Statistiques</strong> - Nombre de trajets et distance moyenne</li>
                             <li><strong>Comparatif par année</strong> - Dès que vos trajets couvrent plus d'une année</li>
@@ -237,9 +243,12 @@
                             <li><strong>Coût de location pour la période</strong> - Coût de location mensuel × 12, au prorata des jours de disponibilité de l'année</li>
                             <li><strong>Frais pour droit d'usage</strong> - ⅔ du coût de location pour la période × facteur de réduction</li>
                             <li><strong>Avantage relatif au fonctionnement</strong> - Km personnels × taux prescrit de l'année (0,33 $ en 2024, 0,34 $ en 2025 et 2026)</li>
-                            <li><strong>Avantage imposable</strong> - Total des deux</li>
+                            <li><strong>Remboursé pour l'usage</strong> et <strong>Remboursé pour le fonctionnement</strong> - Montants que vous avez remboursés à votre employeur, à saisir directement dans cette section</li>
+                            <li><strong>Avantage imposable</strong> - Total des deux, moins les remboursements (jamais négatif)</li>
                         </ul>
-                        <p>Entrez d'abord le <strong>coût de location mensuel</strong> dans la fiche du véhicule (Modifier → Modifier ce véhicule). Les montants que vous remboursez à votre employeur ne sont pas encore déduits.</p>
+                        <p>Entrez d'abord le <strong>coût de location mensuel</strong> dans la fiche du véhicule (Modifier → Modifier ce véhicule).</p>
+                        <p>Les remboursements réduisent l'avantage: pour l'usage de la voiture, ceux payés pendant l'année; pour le fonctionnement, ceux payés au plus tard le 14 février de l'année suivante. Ils figurent aussi sur la page sommaire du PDF.</p>
+                        <p>Si le taux de l'année n'est pas encore publié (par exemple 2027), l'app utilise le dernier taux connu et l'indique en orange comme estimé.</p>
                         <p>Ces calculs sont indicatifs. Validez-les auprès de votre employeur ou de votre comptable.</p>
                     </article>
 
