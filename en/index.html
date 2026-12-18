@@ -72,7 +72,13 @@
                     <a class="feature-card" href="#personal-trip">
                         <div class="feature-icon">🏠</div>
                         <h3>Personal trips</h3>
-                        <p>Only the kilometres matter: quick entry with an optional note.</p>
+                        <p>Only the kilometres matter: quick entry with an optional destination and note.</p>
+                    </a>
+
+                    <a class="feature-card" href="#places">
+                        <div class="feature-icon">📍</div>
+                        <h3>Places</h3>
+                        <p>Your usual places (office, clients, home) in one tap, "I'm Here" to fill in the destination, and the estimated distance with Maps.</p>
                     </a>
 
                     <a class="feature-card" href="#vehicle-screen">
@@ -126,7 +132,7 @@
                     <a class="feature-card" href="#backup">
                         <div class="feature-icon">☁️</div>
                         <h3>Backup</h3>
-                        <p>Back up all your data (vehicles, trips, availability, expenses and repayments) as JSON to iCloud Drive and restore it on the same device or another one.</p>
+                        <p>Back up all your data (vehicles, trips, availability, expenses, repayments and places) as JSON to iCloud Drive and restore it on the same device or another one.</p>
                     </a>
                 </div>
             </div>
@@ -162,7 +168,7 @@
                         <ul>
                             <li><strong>Information</strong> - Current odometer and assignment date. Tap <strong>Details</strong> to see the type, make, model and plate.</li>
                             <li><strong>This Year</strong> - Business and personal km for the current year, split bar and, for a company car, available days</li>
-                            <li><strong>Mileage</strong> - <strong>Business</strong> and <strong>Personal</strong> buttons to add a trip, then Trips, Expenses (personal car), Availability (company car) and Annual Summary</li>
+                            <li><strong>Mileage</strong> - <strong>Business</strong> and <strong>Personal</strong> buttons to add a trip, then Trips, Expenses (personal car), Availability (company car), Places and Annual Summary</li>
                             <li><strong>Documentation</strong> - At the bottom of the screen, opens this page in Safari</li>
                         </ul>
                         <p>The <strong>Edit</strong> menu lets you edit this vehicle, add another one, or back up and restore your data.</p>
@@ -174,16 +180,30 @@
                         <ul>
                             <li><strong>Date</strong> - Date of the trip</li>
                             <li><strong>Odometer start / end</strong> - The start is filled with the current odometer; the distance is calculated</li>
-                            <li><strong>Start location</strong> - Filled with the last destination entered</li>
+                            <li><strong>Start location</strong> - Filled with the last destination entered, always editable</li>
                             <li><strong>Destination</strong> and <strong>Reason</strong> (client, meeting…) - Required</li>
                         </ul>
                         <p>The Add button stays disabled until the destination, the reason and a positive distance are entered.</p>
+                        <p>The 📍 button to the right of the start location and destination lets you choose one of your <a href="#places">places</a>; <strong>I'm Here</strong> fills in the destination with the place where you are. Choosing a place also proposes its usual reason if the reason is empty. When the start location and destination are saved places, the app shows the <strong>estimated driving distance</strong> and can fill in the end odometer.</p>
                     </article>
 
                     <article class="guide-article" id="personal-trip">
                         <h3>🏠 Personal trip</h3>
-                        <p>Tap <strong>Personal</strong> on the vehicle screen. Only the date and odometer are needed; a note is optional.</p>
-                        <p>Start and destination are not requested: for personal use, only the kilometres matter. If you change a business trip to personal, its start and destination are cleared when you save.</p>
+                        <p>Tap <strong>Personal</strong> on the vehicle screen. Only the date and odometer are needed; the destination and note are optional.</p>
+                        <p>For personal use, only the kilometres matter: the start location isn't requested. The destination only keeps things consistent: if you drive home, enter "Home" and your next business trip will start from there. If you change a business trip to personal, its start location is cleared when you save.</p>
+                    </article>
+
+                    <article class="guide-article" id="places">
+                        <h3>📍 Places</h3>
+                        <p>On the vehicle screen, tap <strong>Places</strong> to save the places you drive to often. They are shared by all your vehicles.</p>
+                        <ul>
+                            <li><strong>Name</strong> - What appears as the start location or destination (Office, Client A, Home…)</li>
+                            <li><strong>Location</strong> - Enter the address and tap <strong>Find This Address</strong>, or tap <strong>Use My Current Location</strong>. A map confirms the spot.</li>
+                            <li><strong>Usual reason</strong> (optional) - Proposed as the reason when you choose this place for a business trip</li>
+                        </ul>
+                        <p><strong>I'm Here</strong> - In the trip form, this button finds the saved place within 150 m of you and uses it as the destination. If you're not at a known place, the app offers to create one, with a name taken from the address.</p>
+                        <p><strong>Estimated distance</strong> - If the start location and destination of a business trip are places with a position, the app calculates the route with Maps. A button fills in the end odometer, and an orange warning appears if the distance entered is far from it (more than 5 km and 25%). A round trip or detour can explain the difference.</p>
+                        <p><strong>Privacy</strong> - Your location is requested only when you tap one of these buttons ("While Using the App" permission). Places stay on your device and in your backup. Renaming or deleting a place doesn't change trips already entered.</p>
                     </article>
 
                     <article class="guide-article" id="trip-list">

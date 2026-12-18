@@ -72,7 +72,13 @@
                     <a class="feature-card" href="#personal-trip">
                         <div class="feature-icon">🏠</div>
                         <h3>Trajets personnels</h3>
-                        <p>Seuls les kilomètres comptent: saisie rapide avec une note facultative.</p>
+                        <p>Seuls les kilomètres comptent: saisie rapide avec une destination et une note facultatives.</p>
+                    </a>
+
+                    <a class="feature-card" href="#places">
+                        <div class="feature-icon">📍</div>
+                        <h3>Lieux</h3>
+                        <p>Vos endroits habituels (bureau, clients, maison) en un geste, «&nbsp;Je suis ici&nbsp;» pour remplir la destination et la distance estimée avec Plans.</p>
                     </a>
 
                     <a class="feature-card" href="#vehicle-screen">
@@ -126,7 +132,7 @@
                     <a class="feature-card" href="#backup">
                         <div class="feature-icon">☁️</div>
                         <h3>Sauvegarde</h3>
-                        <p>Sauvegardez toutes vos données (véhicules, trajets, disponibilité, dépenses et remboursements) en JSON sur iCloud Drive et restaurez-les sur le même appareil ou un autre.</p>
+                        <p>Sauvegardez toutes vos données (véhicules, trajets, disponibilité, dépenses, remboursements et lieux) en JSON sur iCloud Drive et restaurez-les sur le même appareil ou un autre.</p>
                     </a>
                 </div>
             </div>
@@ -157,7 +163,7 @@
                         <ul>
                             <li><strong>Informations</strong> - Odomètre actuel et date d'attribution. Touchez <strong>Détails</strong> pour voir le type, la marque, le modèle et la plaque.</li>
                             <li><strong>Cette année</strong> - Km d'affaires et personnels de l'année en cours, barre de répartition et, pour une voiture de fonction, jours de disponibilité</li>
-                            <li><strong>Kilométrage</strong> - Boutons <strong>Affaires</strong> et <strong>Personnel</strong> pour ajouter un trajet, puis Trajets, Dépenses (voiture personnelle), Disponibilité (voiture de fonction) et Sommaire annuel</li>
+                            <li><strong>Kilométrage</strong> - Boutons <strong>Affaires</strong> et <strong>Personnel</strong> pour ajouter un trajet, puis Trajets, Dépenses (voiture personnelle), Disponibilité (voiture de fonction), Lieux et Sommaire annuel</li>
                             <li><strong>Documentation</strong> - Au bas de la fiche, ouvre cette page dans Safari</li>
                         </ul>
                         <p>Le menu <strong>Modifier</strong> permet de modifier ce véhicule, d'en ajouter un autre, ou de sauvegarder et restaurer vos données.</p>
@@ -169,16 +175,30 @@
                         <ul>
                             <li><strong>Date</strong> - Date du déplacement</li>
                             <li><strong>Odomètre Début / Fin</strong> - Le début est rempli avec l'odomètre actuel; la distance est calculée</li>
-                            <li><strong>Départ</strong> - Rempli avec la dernière destination saisie</li>
+                            <li><strong>Départ</strong> - Rempli avec la dernière destination saisie, toujours modifiable</li>
                             <li><strong>Destination</strong> et <strong>Raison</strong> (client, réunion…) - Obligatoires</li>
                         </ul>
                         <p>Le bouton Ajouter reste désactivé tant que la destination, la raison ou une distance positive manquent.</p>
+                        <p>Le bouton 📍 à droite du départ et de la destination permet de choisir un de vos <a href="#places">lieux</a>; <strong>Je suis ici</strong> remplit la destination avec le lieu où vous êtes. Choisir un lieu propose aussi sa raison habituelle si la raison est vide. Quand le départ et la destination sont des lieux enregistrés, l'app affiche la <strong>distance estimée en voiture</strong> et peut remplir l'odomètre de fin.</p>
                     </article>
 
                     <article class="guide-article" id="personal-trip">
                         <h3>🏠 Trajet personnel</h3>
-                        <p>Touchez <strong>Personnel</strong> sur la fiche du véhicule. Seuls la date et l'odomètre sont nécessaires; une note est facultative.</p>
-                        <p>Le départ et la destination ne sont pas demandés: pour l'usage personnel, seuls les kilomètres comptent. Si vous changez un trajet d'affaires en trajet personnel, son départ et sa destination sont effacés à l'enregistrement.</p>
+                        <p>Touchez <strong>Personnel</strong> sur la fiche du véhicule. Seuls la date et l'odomètre sont nécessaires; la destination et la note sont facultatives.</p>
+                        <p>Pour l'usage personnel, seuls les kilomètres comptent: le départ n'est pas demandé. La destination sert seulement à garder la suite cohérente: si vous rentrez à la maison, indiquez «&nbsp;Maison&nbsp;» et votre prochain trajet d'affaires partira de là. Si vous changez un trajet d'affaires en trajet personnel, son départ est effacé à l'enregistrement.</p>
+                    </article>
+
+                    <article class="guide-article" id="places">
+                        <h3>📍 Lieux</h3>
+                        <p>Sur la fiche du véhicule, touchez <strong>Lieux</strong> pour enregistrer les endroits où vous allez souvent. Ils sont communs à tous vos véhicules.</p>
+                        <ul>
+                            <li><strong>Nom</strong> - Ce qui apparaîtra comme départ ou destination (Bureau, Client A, Maison…)</li>
+                            <li><strong>Emplacement</strong> - Entrez l'adresse puis touchez <strong>Trouver cette adresse</strong>, ou touchez <strong>Utiliser ma position actuelle</strong>. Une carte confirme l'endroit.</li>
+                            <li><strong>Raison habituelle</strong> (facultative) - Proposée comme raison quand vous choisissez ce lieu pour un trajet d'affaires</li>
+                        </ul>
+                        <p><strong>Je suis ici</strong> - Dans le formulaire de trajet, ce bouton trouve le lieu enregistré à moins de 150&nbsp;m de vous et l'utilise comme destination. Si vous n'êtes à aucun lieu connu, l'app propose d'en créer un, avec un nom tiré de l'adresse.</p>
+                        <p><strong>Distance estimée</strong> - Si le départ et la destination d'un trajet d'affaires sont des lieux avec une position, l'app calcule l'itinéraire avec Plans. Un bouton remplit l'odomètre de fin, et un avertissement orange s'affiche si la distance saisie s'en écarte beaucoup (plus de 5&nbsp;km et de 25&nbsp;%). Un aller-retour ou un détour peut expliquer l'écart.</p>
+                        <p><strong>Confidentialité</strong> - La position n'est demandée que lorsque vous touchez un de ces boutons (autorisation «&nbsp;pendant l'utilisation de l'app&nbsp;»). Les lieux restent sur votre appareil et dans votre sauvegarde. Renommer ou supprimer un lieu ne modifie pas les trajets déjà saisis.</p>
                     </article>
 
                     <article class="guide-article" id="trip-list">
