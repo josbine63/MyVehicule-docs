@@ -72,7 +72,7 @@
                     <a class="feature-card" href="#personal-trip">
                         <div class="feature-icon">🏠</div>
                         <h3>Trajets personnels</h3>
-                        <p>Seuls les kilomètres comptent: saisie rapide avec une destination et une note facultatives.</p>
+                        <p>Seuls les kilomètres comptent: saisie rapide, avec vos lieux pour le départ et la destination, tous deux facultatifs.</p>
                     </a>
 
                     <a class="feature-card" href="#places">
@@ -91,6 +91,18 @@
                         <div class="feature-icon">📊</div>
                         <h3>Cette année</h3>
                         <p>Kilomètres affaires et personnels de l'année, avec une barre de répartition.</p>
+                    </a>
+
+                    <a class="feature-card" href="#forecast">
+                        <div class="feature-icon">🔮</div>
+                        <h3>Prévision de fin d'année</h3>
+                        <p>À ce rythme, où en serez-vous au 31&nbsp;décembre? Pourcentage d'affaires, km personnels restants et alertes avant de perdre la réduction.</p>
+                    </a>
+
+                    <a class="feature-card" href="#reminders">
+                        <div class="feature-icon">🔔</div>
+                        <h3>Rappels</h3>
+                        <p>Saisie des trajets chaque semaine, registre à exporter en janvier, remboursement avant le 14&nbsp;février.</p>
                     </a>
 
                     <a class="feature-card" href="#availability">
@@ -163,7 +175,8 @@
                         <ul>
                             <li><strong>Informations</strong> - Odomètre actuel et date d'attribution. Touchez <strong>Détails</strong> pour voir le type, la marque, le modèle et la plaque.</li>
                             <li><strong>Cette année</strong> - Km d'affaires et personnels de l'année en cours, barre de répartition et, pour une voiture de fonction, jours de disponibilité</li>
-                            <li><strong>Kilométrage</strong> - Boutons <strong>Affaires</strong> et <strong>Personnel</strong> pour ajouter un trajet, puis Trajets, Dépenses (voiture personnelle), Disponibilité (voiture de fonction), Lieux et Sommaire annuel</li>
+                            <li><strong>Prévision de fin d'année</strong> - Voir <a href="#forecast">ci-dessous</a></li>
+                            <li><strong>Kilométrage</strong> - Boutons <strong>Affaires</strong> et <strong>Personnel</strong> pour ajouter un trajet, puis Trajets, Dépenses (voiture personnelle), Disponibilité (voiture de fonction), Lieux, Rappels et Sommaire annuel</li>
                             <li><strong>Documentation</strong> - Au bas de la fiche, ouvre cette page dans Safari</li>
                         </ul>
                         <p>Le menu <strong>Modifier</strong> permet de modifier ce véhicule, d'en ajouter un autre, ou de sauvegarder et restaurer vos données.</p>
@@ -184,8 +197,8 @@
 
                     <article class="guide-article" id="personal-trip">
                         <h3>🏠 Trajet personnel</h3>
-                        <p>Touchez <strong>Personnel</strong> sur la fiche du véhicule. Seuls la date et l'odomètre sont nécessaires; la destination et la note sont facultatives.</p>
-                        <p>Pour l'usage personnel, seuls les kilomètres comptent: le départ n'est pas demandé. La destination sert seulement à garder la suite cohérente: si vous rentrez à la maison, indiquez «&nbsp;Maison&nbsp;» et votre prochain trajet d'affaires partira de là. Si vous changez un trajet d'affaires en trajet personnel, son départ est effacé à l'enregistrement.</p>
+                        <p>Touchez <strong>Personnel</strong> sur la fiche du véhicule. Seuls la date et l'odomètre sont nécessaires; le départ, la destination et la note sont facultatifs.</p>
+                        <p>Pour l'usage personnel, seuls les kilomètres comptent. Les <a href="#places">lieux</a> fonctionnent comme pour un trajet d'affaires: le départ est rempli avec la dernière destination, le bouton 📍 permet de choisir un lieu, <strong>Je suis ici</strong> remplit la destination et la distance estimée s'affiche entre deux lieux enregistrés. La destination garde la suite cohérente: si vous rentrez à la maison, indiquez «&nbsp;Maison&nbsp;» et votre prochain trajet partira de là.</p>
                     </article>
 
                     <article class="guide-article" id="places">
@@ -197,8 +210,37 @@
                             <li><strong>Raison habituelle</strong> (facultative) - Proposée comme raison quand vous choisissez ce lieu pour un trajet d'affaires</li>
                         </ul>
                         <p><strong>Je suis ici</strong> - Dans le formulaire de trajet, ce bouton trouve le lieu enregistré à moins de 150&nbsp;m de vous et l'utilise comme destination. Si vous n'êtes à aucun lieu connu, l'app propose d'en créer un, avec un nom tiré de l'adresse.</p>
-                        <p><strong>Distance estimée</strong> - Si le départ et la destination d'un trajet d'affaires sont des lieux avec une position, l'app calcule l'itinéraire avec Plans. Un bouton remplit l'odomètre de fin, et un avertissement orange s'affiche si la distance saisie s'en écarte beaucoup (plus de 5&nbsp;km et de 25&nbsp;%). Un aller-retour ou un détour peut expliquer l'écart.</p>
+                        <p><strong>Distance estimée</strong> - Si le départ et la destination d'un trajet (affaires ou personnel) sont des lieux avec une position, l'app calcule l'itinéraire avec Plans. Un bouton remplit l'odomètre de fin, et un avertissement orange s'affiche si la distance saisie s'en écarte beaucoup (plus de 5&nbsp;km et de 25&nbsp;%). Un aller-retour ou un détour peut expliquer l'écart.</p>
                         <p><strong>Confidentialité</strong> - La position n'est demandée que lorsque vous touchez un de ces boutons (autorisation «&nbsp;pendant l'utilisation de l'app&nbsp;»). Les lieux restent sur votre appareil et dans votre sauvegarde. Renommer ou supprimer un lieu ne modifie pas les trajets déjà saisis.</p>
+                    </article>
+
+                    <article class="guide-article" id="forecast">
+                        <h3>🔮 Prévision de fin d'année</h3>
+                        <p>Après 14&nbsp;jours disponibles dans l'année et un premier trajet, la fiche du véhicule affiche une <strong>prévision de fin d'année</strong>: l'app prolonge jusqu'au 31&nbsp;décembre le rythme observé jusqu'ici (km par jour disponible).</p>
+                        <ul>
+                            <li><strong>Usage d'affaires</strong> - Pourcentage prévu en fin d'année</li>
+                            <li><strong>Km personnels</strong> (voiture de fonction) - Km prévus et plafond de l'année (1&nbsp;667&nbsp;km par période de 30&nbsp;jours disponibles, en tenant compte des indisponibilités déjà saisies, même futures)</li>
+                            <li><strong>Km personnels restants avant le plafond</strong> (voiture de fonction)</li>
+                            <li><strong>Km d'affaires</strong> (voiture personnelle) - Km prévus en fin d'année</li>
+                        </ul>
+                        <p>Pour une voiture de fonction, des alertes orange apparaissent quand:</p>
+                        <ul>
+                            <li>l'usage d'affaires prévu est de 50&nbsp;% ou moins: les frais pour droit d'usage ne seraient pas réduits;</li>
+                            <li>l'usage d'affaires prévu est entre 50 et 55&nbsp;%: vous êtes près du seuil;</li>
+                            <li>les km personnels prévus dépassent le plafond de l'année: la réduction serait perdue.</li>
+                        </ul>
+                        <p>C'est une estimation à titre indicatif: un trajet inhabituel ou des vacances non saisies changent le résultat.</p>
+                    </article>
+
+                    <article class="guide-article" id="reminders">
+                        <h3>🔔 Rappels</h3>
+                        <p>Sur la fiche du véhicule, touchez <strong>Rappels</strong>. Au premier rappel activé, l'app demande la permission d'envoyer des notifications.</p>
+                        <ul>
+                            <li><strong>Rappel hebdomadaire</strong> - Le jour et l'heure de votre choix (vendredi 17&nbsp;h par défaut), pour saisir vos trajets pendant que vous vous en souvenez</li>
+                            <li><strong>Registre en janvier</strong> - Le 5&nbsp;janvier à 9&nbsp;h, pour exporter le <a href="#trip-log-report">registre PDF</a> de l'année écoulée</li>
+                            <li><strong>Remboursement du fonctionnement</strong> (voiture de fonction) - Le 1er&nbsp;février à 9&nbsp;h, pour rembourser votre employeur avant le 14&nbsp;février et entrer le montant dans l'<a href="#taxable-benefit">avantage imposable</a></li>
+                        </ul>
+                        <p>Les rappels sont des notifications locales: rien ne quitte votre appareil. Si les notifications sont désactivées dans Réglages, l'écran Rappels l'indique.</p>
                     </article>
 
                     <article class="guide-article" id="trip-list">

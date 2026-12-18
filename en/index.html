@@ -72,7 +72,7 @@
                     <a class="feature-card" href="#personal-trip">
                         <div class="feature-icon">🏠</div>
                         <h3>Personal trips</h3>
-                        <p>Only the kilometres matter: quick entry with an optional destination and note.</p>
+                        <p>Only the kilometres matter: quick entry, with your places for the optional start location and destination.</p>
                     </a>
 
                     <a class="feature-card" href="#places">
@@ -91,6 +91,18 @@
                         <div class="feature-icon">📊</div>
                         <h3>This year</h3>
                         <p>Business and personal kilometres for the year, with a split bar.</p>
+                    </a>
+
+                    <a class="feature-card" href="#forecast">
+                        <div class="feature-icon">🔮</div>
+                        <h3>Year-end forecast</h3>
+                        <p>At this pace, where will you be on December 31? Business-use percentage, personal km left and alerts before you lose the reduction.</p>
+                    </a>
+
+                    <a class="feature-card" href="#reminders">
+                        <div class="feature-icon">🔔</div>
+                        <h3>Reminders</h3>
+                        <p>Enter your trips every week, export the trip log in January, repay by February 14.</p>
                     </a>
 
                     <a class="feature-card" href="#availability">
@@ -168,7 +180,8 @@
                         <ul>
                             <li><strong>Information</strong> - Current odometer and assignment date. Tap <strong>Details</strong> to see the type, make, model and plate.</li>
                             <li><strong>This Year</strong> - Business and personal km for the current year, split bar and, for a company car, available days</li>
-                            <li><strong>Mileage</strong> - <strong>Business</strong> and <strong>Personal</strong> buttons to add a trip, then Trips, Expenses (personal car), Availability (company car), Places and Annual Summary</li>
+                            <li><strong>Year-End Forecast</strong> - See <a href="#forecast">below</a></li>
+                            <li><strong>Mileage</strong> - <strong>Business</strong> and <strong>Personal</strong> buttons to add a trip, then Trips, Expenses (personal car), Availability (company car), Places, Reminders and Annual Summary</li>
                             <li><strong>Documentation</strong> - At the bottom of the screen, opens this page in Safari</li>
                         </ul>
                         <p>The <strong>Edit</strong> menu lets you edit this vehicle, add another one, or back up and restore your data.</p>
@@ -189,8 +202,8 @@
 
                     <article class="guide-article" id="personal-trip">
                         <h3>🏠 Personal trip</h3>
-                        <p>Tap <strong>Personal</strong> on the vehicle screen. Only the date and odometer are needed; the destination and note are optional.</p>
-                        <p>For personal use, only the kilometres matter: the start location isn't requested. The destination only keeps things consistent: if you drive home, enter "Home" and your next business trip will start from there. If you change a business trip to personal, its start location is cleared when you save.</p>
+                        <p>Tap <strong>Personal</strong> on the vehicle screen. Only the date and odometer are needed; the start location, destination and note are optional.</p>
+                        <p>For personal use, only the kilometres matter. <a href="#places">Places</a> work just like for a business trip: the start location is filled with the last destination, the 📍 button lets you choose a place, <strong>I'm Here</strong> fills in the destination and the estimated distance appears between two saved places. The destination keeps things consistent: if you drive home, enter "Home" and your next trip will start from there.</p>
                     </article>
 
                     <article class="guide-article" id="places">
@@ -202,8 +215,37 @@
                             <li><strong>Usual reason</strong> (optional) - Proposed as the reason when you choose this place for a business trip</li>
                         </ul>
                         <p><strong>I'm Here</strong> - In the trip form, this button finds the saved place within 150 m of you and uses it as the destination. If you're not at a known place, the app offers to create one, with a name taken from the address.</p>
-                        <p><strong>Estimated distance</strong> - If the start location and destination of a business trip are places with a position, the app calculates the route with Maps. A button fills in the end odometer, and an orange warning appears if the distance entered is far from it (more than 5 km and 25%). A round trip or detour can explain the difference.</p>
+                        <p><strong>Estimated distance</strong> - If the start location and destination of a trip (business or personal) are places with a position, the app calculates the route with Maps. A button fills in the end odometer, and an orange warning appears if the distance entered is far from it (more than 5 km and 25%). A round trip or detour can explain the difference.</p>
                         <p><strong>Privacy</strong> - Your location is requested only when you tap one of these buttons ("While Using the App" permission). Places stay on your device and in your backup. Renaming or deleting a place doesn't change trips already entered.</p>
+                    </article>
+
+                    <article class="guide-article" id="forecast">
+                        <h3>🔮 Year-end forecast</h3>
+                        <p>After 14 available days in the year and a first trip, the vehicle screen shows a <strong>year-end forecast</strong>: the app extends the pace observed so far (km per available day) to December 31.</p>
+                        <ul>
+                            <li><strong>Business use</strong> - Projected percentage at year end</li>
+                            <li><strong>Personal km</strong> (company car) - Projected km and the year's limit (1,667 km per 30-day period of availability, taking into account unavailability already entered, even future periods)</li>
+                            <li><strong>Personal km left before the limit</strong> (company car)</li>
+                            <li><strong>Business km</strong> (personal car) - Projected km at year end</li>
+                        </ul>
+                        <p>For a company car, orange alerts appear when:</p>
+                        <ul>
+                            <li>projected business use is 50% or less: the standby charge wouldn't be reduced;</li>
+                            <li>projected business use is between 50 and 55%: you're close to the threshold;</li>
+                            <li>projected personal km exceed the year's limit: the reduction would be lost.</li>
+                        </ul>
+                        <p>This is an estimate for information only: an unusual trip or vacation not entered changes the result.</p>
+                    </article>
+
+                    <article class="guide-article" id="reminders">
+                        <h3>🔔 Reminders</h3>
+                        <p>On the vehicle screen, tap <strong>Reminders</strong>. When you turn on the first reminder, the app asks for permission to send notifications.</p>
+                        <ul>
+                            <li><strong>Weekly reminder</strong> - The day and time of your choice (Friday 5 PM by default), to enter your trips while you still remember them</li>
+                            <li><strong>Trip log in January</strong> - January 5 at 9 AM, to export the past year's <a href="#trip-log-report">PDF trip log</a></li>
+                            <li><strong>Operating costs repayment</strong> (company car) - February 1 at 9 AM, to repay your employer by February 14 and enter the amount in the <a href="#taxable-benefit">taxable benefit</a></li>
+                        </ul>
+                        <p>Reminders are local notifications: nothing leaves your device. If notifications are turned off in Settings, the Reminders screen says so.</p>
                     </article>
 
                     <article class="guide-article" id="trip-list">
