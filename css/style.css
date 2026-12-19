@@ -451,3 +451,30 @@ a.feature-card:focus-visible {
         grid-template-columns: 1fr;
     }
 }
+
+/* Bandeau de la suite MyApps, au début de la page, avec un lien vers l'index de toutes les documentations */
+.suite-banner {
+    display: inline-flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 18px;
+    margin-bottom: 24px;
+    border: 1px solid var(--border-color);
+    border-radius: 999px;
+    background: var(--background);
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+}
+
+.suite-banner a {
+    color: var(--primary-color);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.suite-banner a:hover,
+.suite-banner a:focus-visible {
+    text-decoration: underline;
+}
