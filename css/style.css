@@ -480,3 +480,8 @@ a.feature-card:focus-visible {
 .suite-banner a:focus-visible {
     text-decoration: underline;
 }
+
+/* Bandeau MyApps à la place du titre de la section des fonctionnalités */
+#features .suite-banner {
+    margin-bottom: 40px;
+}
