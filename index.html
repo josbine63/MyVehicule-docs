@@ -104,7 +104,7 @@
                     <a class="feature-card" href="#siri">
                         <div class="feature-icon">🎙️</div>
                         <h3>Raccourcis Siri</h3>
-                        <p>« Je suis arrivé », « Ajouter un trajet » et « Où j'en suis »: saisissez vos trajets et consultez votre bilan à la voix.</p>
+                        <p>« Nouveau trajet », « Je suis arrivé » et « Où j'en suis »: dictez les trois derniers chiffres de l'odomètre, Siri complète la lecture et vous la fait confirmer.</p>
                     </a>
 
                     <a class="feature-card" href="#availability">
@@ -251,9 +251,11 @@
                         <p>Trois raccourcis sont prêts à utiliser, sans configuration, avec Siri, Spotlight, l'app Raccourcis ou le bouton Action:</p>
                         <ul>
                             <li><strong>« Je suis arrivé dans MyVehicule »</strong> - Siri demande l'odomètre et le type de trajet (affaires ou personnel). Votre position donne le <a href="#places">lieu enregistré</a> le plus proche, qui devient la destination; le départ est la destination précédente. Si la position n'est pas disponible, Siri vous demande où vous êtes parmi vos lieux.</li>
-                            <li><strong>« Ajouter un trajet dans MyVehicule »</strong> - Siri demande le type de trajet, la destination parmi vos lieux et l'odomètre de fin. Le départ et l'odomètre de départ sont repris du trajet précédent.</li>
+                            <li><strong>« Nouveau trajet dans MyVehicule »</strong> (ou « Ajouter un trajet dans MyVehicule ») - Siri demande les trois derniers chiffres de l'odomètre, complète la lecture et la répète avec la distance pour que vous la confirmiez («&nbsp;48&nbsp;215&nbsp;km, un trajet de 32&nbsp;km. C'est bien ça?&nbsp;»). Il demande ensuite le type de trajet et, pour un trajet d'affaires, la destination parmi vos lieux. Le départ et l'odomètre de départ sont repris du trajet précédent. Rien n'est enregistré avant la fin des questions.</li>
                             <li><strong>« Où j'en suis dans MyVehicule »</strong> - Siri donne les km d'affaires et personnels de l'année, le pourcentage d'affaires et, pour une voiture de fonction, les km personnels restants avant le plafond. Les alertes de la <a href="#forecast">prévision de fin d'année</a> s'affichent aussi.</li>
                         </ul>
+                        <p><strong>Dicter l'odomètre</strong> - Dites les trois derniers chiffres, un à la fois («&nbsp;deux, un, cinq&nbsp;») ou d'un coup («&nbsp;215&nbsp;»); les zéros comptent («&nbsp;zéro, un, deux&nbsp;»). L'app prend la plus petite lecture, plus élevée que la précédente, qui se termine par ces chiffres: après 48&nbsp;183, «&nbsp;215&nbsp;» donne 48&nbsp;215; après 48&nbsp;950, «&nbsp;012&nbsp;» donne 49&nbsp;012. Vous pouvez aussi dire la lecture complète («&nbsp;48&nbsp;215&nbsp;») en tout temps. Siri demande la lecture complète quand trois chiffres ne suffisent pas: aucune lecture précédente, mêmes trois chiffres que la dernière lecture (1&nbsp;000&nbsp;km d'écart), ou distance en voiture qui laisse croire à un millier de kilomètres de plus. Si vous répondez «&nbsp;Non&nbsp;» à la confirmation, Siri redemande les chiffres.</p>
+                        <p><strong>Phrases libres</strong> - Vous n'êtes pas limité aux phrases ci-dessus: Siri comprend aussi «&nbsp;Note mon trajet dans mon auto, l'odomètre indique 2 1 5&nbsp;» ou «&nbsp;Ajoute un trajet d'affaires chez le client Tremblay dans MyVehicule&nbsp;». Il remplit ce qu'il a compris et demande le reste. Nommez l'app dans la phrase: MyVehicule, «&nbsp;mon auto&nbsp;» ou «&nbsp;mon véhicule&nbsp;» (inutile si MyVehicule est déjà ouvert à l'écran). Pour dire seulement «&nbsp;Nouveau trajet&nbsp;», voyez la <a href="#faq">foire aux questions</a>.</p>
                         <p>Pour un trajet d'affaires, la raison est la raison habituelle du lieu; Siri la demande seulement s'il n'y en a pas. Si l'odomètre donné n'est pas plus élevé que le départ, Siri le redemande. Le véhicule utilisé est celui de votre trajet le plus récent; vous pouvez en choisir un autre dans l'app Raccourcis.</p>
                         <p>Dans l'app, touchez <strong>…</strong> puis <strong>Réglages</strong> sur la liste des véhicules: la section <strong>Raccourcis Siri</strong> rappelle les phrases à dire, et le bouton <strong>Raccourcis MyVehicule</strong> ouvre la page de l'app dans l'app Raccourcis (pour ajouter un raccourci au bouton Action ou à l'écran d'accueil, par exemple). Le même écran donne accès aux <a href="#places">lieux</a>, aux <a href="#reminders">rappels</a> et à la page de MyVehicule dans Réglages, pour autoriser la position et les notifications.</p>
                         <p>Vous pouvez aussi trouver les raccourcis en tapant « MyVehicule » dans Spotlight, ou dans l'app Raccourcis en créant un raccourci et en cherchant « MyVehicule » parmi les actions.</p>
@@ -373,6 +375,10 @@
                 <h2>Questions fréquentes</h2>
 
                 <div class="faq-list">
+                    <details class="faq-item">
+                        <summary>Dois-je dire «&nbsp;dans MyVehicule&nbsp;» à Siri?</summary>
+                        <p>Oui, Siri doit savoir quelle app utiliser. Vous pouvez dire MyVehicule, «&nbsp;mon auto&nbsp;» ou «&nbsp;mon véhicule&nbsp;». Pour dire seulement «&nbsp;Dis Siri, nouveau trajet&nbsp;», créez votre propre raccourci: dans l'app Raccourcis, touchez <strong>+</strong>, ajoutez l'action <strong>Ajouter un trajet</strong> (MyVehicule), choisissez votre véhicule et nommez le raccourci <strong>Nouveau trajet</strong>. Vous pouvez aussi l'attribuer au bouton Action.</p>
+                    </details>
                     <details class="faq-item">
                         <summary>Pourquoi le départ et la destination ne sont-ils pas demandés pour un trajet personnel?</summary>
                         <p>Le registre exigé par l'ARC et Revenu Québec détaille les trajets d'affaires. Pour l'usage personnel, seul le nombre de kilomètres compte.</p>

@@ -104,7 +104,7 @@
                     <a class="feature-card" href="#siri">
                         <div class="feature-icon">🎙️</div>
                         <h3>Siri shortcuts</h3>
-                        <p>“I've arrived”, “Add a trip” and “Where am I at”: log your trips and check your status by voice.</p>
+                        <p>“New trip”, “I've arrived” and “Where am I at”: say the last three digits of the odometer, Siri completes the reading and has you confirm it.</p>
                     </a>
 
                     <a class="feature-card" href="#availability">
@@ -256,9 +256,11 @@
                         <p>Three shortcuts are ready to use, with no setup, from Siri, Spotlight, the Shortcuts app or the Action button:</p>
                         <ul>
                             <li><strong>“I've arrived in MyVehicule”</strong> - Siri asks for the odometer reading and the trip type (business or personal). Your location gives the nearest <a href="#places">saved place</a>, which becomes the destination; the start location is the previous destination. If your location isn't available, Siri asks which of your places you're at.</li>
-                            <li><strong>“Add a trip in MyVehicule”</strong> - Siri asks for the trip type, the destination among your places and the end odometer. The start location and start odometer come from the previous trip.</li>
+                            <li><strong>“New trip in MyVehicule”</strong> (or “Add a trip in MyVehicule”) - Siri asks for the last three digits of the odometer, completes the reading and repeats it with the distance for you to confirm (“48,215 km, a 32 km trip. Is that right?”). It then asks for the trip type and, for a business trip, the destination among your places. The start location and start odometer come from the previous trip. Nothing is saved until all the questions are answered.</li>
                             <li><strong>“Where am I at in MyVehicule”</strong> - Siri gives this year's business and personal km, the business-use percentage and, for a company car, the personal km left before the limit. The <a href="#forecast">year-end forecast</a> alerts are shown too.</li>
                         </ul>
+                        <p><strong>Saying the odometer</strong> - Say the last three digits, one at a time (“two, one, five”) or at once (“215”); zeros count (“zero, one, two”). The app takes the lowest reading above the previous one that ends with these digits: after 48,183, “215” gives 48,215; after 48,950, “012” gives 49,012. You can also say the full reading (“48,215”) at any time. Siri asks for the full reading when three digits aren't enough: no previous reading, the same three digits as the last reading (1,000 km apart), or a driving distance that suggests another thousand kilometres. If you answer “No” to the confirmation, Siri asks for the digits again.</p>
+                        <p><strong>Your own words</strong> - You're not limited to the phrases above: Siri also understands “Log my trip in MyVehicule, the odometer reads 2 1 5” or “Add a business trip to the Tremblay client in MyVehicule”. It fills in what it understood and asks for the rest. Name the app in the request: MyVehicule or “My Vehicle” (not needed when MyVehicule is already open on screen). To say just “New trip”, see the <a href="#faq">FAQ</a>.</p>
                         <p>For a business trip, the reason is the place's usual reason; Siri asks only if there isn't one. If the odometer reading isn't higher than the start, Siri asks again. The vehicle used is the one from your most recent trip; you can choose another in the Shortcuts app.</p>
                         <p>In the app, tap <strong>…</strong> then <strong>Settings</strong> on the vehicle list: the <strong>Siri Shortcuts</strong> section lists the phrases to say, and the <strong>MyVehicule Shortcuts</strong> button opens the app's page in the Shortcuts app (to add a shortcut to the Action button or the Home Screen, for example). The same screen gives access to <a href="#places">places</a>, <a href="#reminders">reminders</a> and MyVehicule's page in Settings, to allow location and notifications.</p>
                         <p>You can also find the shortcuts by typing “MyVehicule” in Spotlight, or in the Shortcuts app by creating a shortcut and searching for “MyVehicule” among the actions.</p>
@@ -378,6 +380,10 @@
                 <h2>Frequently asked questions</h2>
 
                 <div class="faq-list">
+                    <details class="faq-item">
+                        <summary>Do I have to say “in MyVehicule” to Siri?</summary>
+                        <p>Yes, Siri needs to know which app to use. You can say MyVehicule or “My Vehicle”. To say just “Hey Siri, new trip”, create your own shortcut: in the Shortcuts app, tap <strong>+</strong>, add the <strong>Add Trip</strong> action (MyVehicule), choose your vehicle and name the shortcut <strong>New Trip</strong>. You can also assign it to the Action button.</p>
+                    </details>
                     <details class="faq-item">
                         <summary>Why aren't start and destination requested for a personal trip?</summary>
                         <p>The log required by the CRA and Revenu Québec details business trips. For personal use, only the number of kilometres matters.</p>
