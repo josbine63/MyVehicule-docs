@@ -452,22 +452,18 @@ a.feature-card:focus-visible {
     }
 }
 
-/* Bandeau de la suite MyApps, au début de la page, avec un lien vers l'index de toutes les documentations */
+/* Bandeau de la suite MyApps, au centre de la barre du haut */
+.nav-container {
+    position: relative;
+}
+
 .suite-banner {
-    display: flex;
-    width: fit-content;
-    max-width: 100%;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-items: center;
-    gap: 6px;
-    padding: 8px 18px;
-    margin: 0 auto 24px;
-    border: 1px solid var(--border-color);
-    border-radius: 999px;
-    background: var(--background);
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
     color: var(--text-secondary);
     font-size: 0.9rem;
+    white-space: nowrap;
 }
 
 .suite-banner a {
@@ -481,7 +477,22 @@ a.feature-card:focus-visible {
     text-decoration: underline;
 }
 
-/* Bandeau MyApps à la place du titre de la section des fonctionnalités */
-#features .suite-banner {
-    margin-bottom: 40px;
+/* Petits écrans : le bandeau passe sur une deuxième ligne de la barre */
+@media (max-width: 640px) {
+    .nav-container {
+        height: auto;
+        flex-wrap: wrap;
+        padding: 10px 20px 8px;
+        row-gap: 4px;
+    }
+
+    .suite-banner {
+        position: static;
+        transform: none;
+        order: 3;
+        flex-basis: 100%;
+        text-align: center;
+        white-space: normal;
+        font-size: 0.8rem;
+    }
 }
